@@ -64,5 +64,3 @@ npm start
 ```
 
 The backend serves the built frontend from `frontend/dist` when `NODE_ENV=production`.
-
-
